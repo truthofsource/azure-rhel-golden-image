@@ -6,7 +6,7 @@
 
 ## Business problem
 
-A template can pass validation while its image still fails to boot on the VM size a team intends to use. This project keeps a candidate out of the gallery’s `latest` selection until a fresh VM boots that exact version and passes guest checks.
+When teams build Azure VMs from different marketplace images or older custom builds, servers can start with different packages, patch levels, and security settings. That makes it harder to troubleshoot problems or explain why one server passes a security check and another fails. A tested, versioned RHEL image gives teams a consistent starting point for new VMs and a known version to return to if a newer build causes problems.
 
 ## Tools used and what they do
 
